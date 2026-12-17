@@ -1,0 +1,13 @@
+# secrets and local data - NEVER commit these
+.env
+data/
+*.db
+*.db-wal
+*.db-shm
+.secret
+# dependencies and build output
+node_modules/
+desktop/node_modules/
+desktop/dist/
+.DS_Store
+Thumbs.db

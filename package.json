@@ -1,0 +1,17 @@
+{
+  "name": "iim",
+  "version": "2.3.0",
+  "description": "IIM - IT Infra Manager: multi-tenant IT asset and endpoint console",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}

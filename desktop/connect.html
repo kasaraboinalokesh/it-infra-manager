@@ -1,0 +1,9 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>IIM</title><style>
+body{font:15px system-ui,sans-serif;background:#11141a;color:#e8ebf0;display:flex;align-items:center;justify-content:center;height:100vh;margin:0}
+.c{background:#1a1f27;border:1px solid #2b3340;border-radius:12px;padding:28px;width:420px}h1{margin:0 0 6px;font-size:22px}p{color:#98a2b3}
+input,button{width:100%;padding:10px;border-radius:8px;border:1px solid #2b3340;font:inherit;margin-top:10px}input{background:#11141a;color:#e8ebf0}button{background:#2f6fed;color:#fff;border:0;cursor:pointer}#e{color:#ff6b6b;font-size:13px}</style></head>
+<body><div class="c"><h1>IIM <span style="color:#98a2b3;font-size:14px">IT Infra Manager</span></h1><p>Enter the address of your IIM server (given by your IT admin).</p>
+<input id="u" placeholder="e.g. http://192.168.1.20:3000 or https://iim.yourcompany.com"><div id="e"></div><button onclick="go()">Connect</button></div>
+<script>const q=new URLSearchParams(location.search);if(q.get('err'))document.getElementById('e').textContent='Could not reach the server: '+q.get('err');
+window.iim.getUrl().then(u=>document.getElementById('u').value=u);function go(){window.iim.connect(document.getElementById('u').value)}
+document.getElementById('u').addEventListener('keydown',e=>{if(e.key==='Enter')go()})</script></body></html>

@@ -1,0 +1,49 @@
+{
+  "name": "iim-desktop",
+  "version": "1.0.0",
+  "description": "IIM - IT Infra Manager desktop app",
+  "main": "main.js",
+  "author": "IIM",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --publish never"
+  },
+  "build": {
+    "appId": "com.iim.itinframanager",
+    "productName": "IIM - IT Infra Manager",
+    "files": [
+      "main.js",
+      "preload.js",
+      "connect.html",
+      "icon.png"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "icon.png"
+    },
+    "mac": {
+      "target": "dmg",
+      "icon": "icon.png",
+      "category": "public.app-category.utilities"
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb"
+      ],
+      "icon": "icon.png",
+      "category": "Utility"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
